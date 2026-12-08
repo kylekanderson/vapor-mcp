@@ -1,0 +1,22 @@
+{
+  "name": "vapor-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that wraps the Laravel Vapor CLI, with an opt-in read-only Tinker",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Kyle Anderson",
+  "repository": "github:kylekanderson/vapor-mcp",
+  "keywords": ["mcp", "laravel", "vapor", "tinker"],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "vapor-mcp": "server.js"
+  },
+  "files": ["server.js", "tinker.js"],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
